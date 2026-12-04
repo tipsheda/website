@@ -164,7 +164,7 @@ a:hover:not(:has(img)) {
 .half-width-scaling-image {
   display: block;
   margin: auto;
-  margin-top: 0.25em;
+  margin-top: 1em;
   max-width: min(14em, 50%);
   width: calc(100% - 1em);
 }
